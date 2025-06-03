@@ -1,0 +1,176 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_odys_gritty-glitch_s_p.wav lokey=36 hikey=36 end=11896 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_odys_grungy_m_p.wav lokey=37 hikey=37 end=6592 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_odys_hard-discord_s_p.wav lokey=38 hikey=38 end=12305 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_odys_metal-spring_s_p.wav lokey=39 hikey=39 end=13225 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_odys_metallic+low-tone_m_p.wav lokey=40 hikey=40 end=11040 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_odys_nano_m_p.wav lokey=41 hikey=41 end=4400 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_odys_skimpy_s_p.wav lokey=42 hikey=42 end=4396 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_odys_textured-transients_s_p.wav lokey=43 hikey=43 end=7856 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_odys_tough-pink_m_p.wav lokey=44 hikey=44 end=10528 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_bright-fizz-metal_s_p.wav lokey=45 hikey=45 end=15680 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_bright-noise-1_s_p.wav lokey=46 hikey=46 end=8070 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_bright-noise-1-b_s_p.wav lokey=47 hikey=47 end=8807 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_bright-noise-2_m_p.wav lokey=48 hikey=48 end=11264 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_bright-noise-3_m_p.wav lokey=49 hikey=49 end=11632 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_cane-noise_m_p.wav lokey=50 hikey=50 end=9232 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_cane-noise-b_m_p.wav lokey=51 hikey=51 end=8888 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_crisp-noise_s_p.wav lokey=52 hikey=52 end=13184 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_high-frequency_s_p.wav lokey=53 hikey=53 end=6384 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_noise-double-hit_s_p.wav lokey=54 hikey=54 end=12304 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_noise-double-hit-b_m_p.wav lokey=55 hikey=55 end=12304 pitch_keycenter=55 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_noise-snap_m_p.wav lokey=56 hikey=56 end=7064 pitch_keycenter=56 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_noise-snap-b_m_p.wav lokey=57 hikey=57 end=8580 pitch_keycenter=57 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_noise-sticks_m_p.wav lokey=58 hikey=58 end=9376 pitch_keycenter=58 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_noise-sticks-b_m_p.wav lokey=59 hikey=59 end=8591 pitch_keycenter=59 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_noise-sticks-c_s_p.wav lokey=60 hikey=60 end=9376 pitch_keycenter=60 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro1_noise-zip-knock_m_p.wav lokey=61 hikey=61 end=9120 pitch_keycenter=61 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_bell-muted_m_p.wav lokey=62 hikey=62 end=10672 pitch_keycenter=62 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_chunky-expel_s_p.wav lokey=63 hikey=63 end=8808 pitch_keycenter=63 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_chunky-metal_m_p.wav lokey=64 hikey=64 end=11016 pitch_keycenter=64 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_chunky-metal-b_m_p.wav lokey=65 hikey=65 end=8760 pitch_keycenter=65 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_crystal-expel_m_p.wav lokey=66 hikey=66 end=8880 pitch_keycenter=66 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_discordant-metal_m_p.wav lokey=67 hikey=67 end=11024 pitch_keycenter=67 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_expel_m_p.wav lokey=68 hikey=68 end=9584 pitch_keycenter=68 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_expel-b_s_p.wav lokey=69 hikey=69 end=9696 pitch_keycenter=69 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_hammer-chisel_m_p.wav lokey=70 hikey=70 end=8349 pitch_keycenter=70 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_hammer-chisel-b_m_p.wav lokey=71 hikey=71 end=8604 pitch_keycenter=71 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_harmonic-bite-1_s_p.wav lokey=72 hikey=72 end=6408 pitch_keycenter=72 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_harmonic-bite-2_m_p.wav lokey=73 hikey=73 end=6656 pitch_keycenter=73 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_harmonic-bite-3_s_p.wav lokey=74 hikey=74 end=7776 pitch_keycenter=74 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_harmonic-transient_m_p.wav lokey=75 hikey=75 end=7656 pitch_keycenter=75 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_harmonic-transient-b_m_p.wav lokey=76 hikey=76 end=6624 pitch_keycenter=76 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_ice_s_p.wav lokey=77 hikey=77 end=8424 pitch_keycenter=77 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_ice-bell_m_p.wav lokey=78 hikey=78 end=8848 pitch_keycenter=78 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_ice-pick-1_m_p.wav lokey=79 hikey=79 end=10520 pitch_keycenter=79 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_ice-pick-2_s_p.wav lokey=80 hikey=80 end=7352 pitch_keycenter=80 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_metallic-ripple-1_s_p.wav lokey=81 hikey=81 end=10533 pitch_keycenter=81 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_metallic-ripple-2_m_p.wav lokey=82 hikey=82 end=14144 pitch_keycenter=82 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_noise-1_s_p.wav lokey=83 hikey=83 end=6848 pitch_keycenter=83 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_noise-2_m_p.wav lokey=84 hikey=84 end=7616 pitch_keycenter=84 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_surreal_m_p.wav lokey=85 hikey=85 end=10216 pitch_keycenter=85 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_transient-noise_s_p.wav lokey=86 hikey=86 end=7344 pitch_keycenter=86 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_pro5_weird-metal-muted_s_p.wav lokey=87 hikey=87 end=12320 pitch_keycenter=87 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sh09_bass-hat_s_p.wav lokey=88 hikey=88 end=22736 pitch_keycenter=88 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sh09_classic-noise-1_m_p.wav lokey=89 hikey=89 end=14048 pitch_keycenter=89 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sh09_classic-noise-2_m_p.wav lokey=90 hikey=90 end=16592 pitch_keycenter=90 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sh09_closed-to-open-choke_s_p.wav lokey=91 hikey=91 end=17728 pitch_keycenter=91 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sh09_laser_s_p.wav lokey=92 hikey=92 end=10984 pitch_keycenter=92 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_ball-bearings_m_p.wav lokey=93 hikey=93 end=4020 pitch_keycenter=93 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_biting_s_p.wav lokey=94 hikey=94 end=13312 pitch_keycenter=94 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_chisel-strike_m_p.wav lokey=95 hikey=95 end=13824 pitch_keycenter=95 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_chunky-metal_m_p.wav lokey=96 hikey=96 end=8912 pitch_keycenter=96 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_classic-2_m_p.wav lokey=97 hikey=97 end=35328 pitch_keycenter=97 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_classic-2-b_s_p.wav lokey=98 hikey=98 end=28479 pitch_keycenter=98 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_classic-bite_m_p.wav lokey=99 hikey=99 end=10576 pitch_keycenter=99 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_classic-smack_s_p.wav lokey=100 hikey=100 end=17120 pitch_keycenter=100 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_cold-chisel_m_p.wav lokey=101 hikey=101 end=8192 pitch_keycenter=101 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_cold-pop-1_m_p.wav lokey=102 hikey=102 end=10960 pitch_keycenter=102 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_cold-pop-2_m_p.wav lokey=103 hikey=103 end=10976 pitch_keycenter=103 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_deep-click_m_p.wav lokey=104 hikey=104 end=25248 pitch_keycenter=104 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_expel-hard_s_p.wav lokey=105 hikey=105 end=8704 pitch_keycenter=105 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_gated-noise_m_p.wav lokey=106 hikey=106 end=9440 pitch_keycenter=106 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_hard_s_p.wav lokey=107 hikey=107 end=13256 pitch_keycenter=107 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_harsh-sync_m_p.wav lokey=108 hikey=108 end=16544 pitch_keycenter=108 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_harsh-transient_m_p.wav lokey=109 hikey=109 end=9920 pitch_keycenter=109 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_marble_m_p.wav lokey=110 hikey=110 end=8800 pitch_keycenter=110 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_metal+noise_m_p.wav lokey=111 hikey=111 end=15776 pitch_keycenter=111 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_mid-snap_s_p.wav lokey=112 hikey=112 end=14784 pitch_keycenter=112 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_noise-chisel_s_p.wav lokey=113 hikey=113 end=8360 pitch_keycenter=113 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_shlurp_s_p.wav lokey=114 hikey=114 end=15040 pitch_keycenter=114 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_smack_s_p.wav lokey=115 hikey=115 end=13248 pitch_keycenter=115 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_snappy_s_p.wav lokey=116 hikey=116 end=13248 pitch_keycenter=116 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_spot-on_s_p.wav lokey=117 hikey=117 end=6664 pitch_keycenter=117 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_spot-on-b_s_p.wav lokey=118 hikey=118 end=6664 pitch_keycenter=118 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_woody-noise_m_p.wav lokey=119 hikey=119 end=8832 pitch_keycenter=119 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

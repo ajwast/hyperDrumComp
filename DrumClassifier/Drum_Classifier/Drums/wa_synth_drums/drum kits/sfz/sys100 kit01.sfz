@@ -1,0 +1,32 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\special processed drums\imaginary-drums\mallet\wasd_mallet_sys100_acoustic-rich-kick_s_v.wav lokey=35 hikey=35 end=18192 pitch_keycenter=35 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\almost real\wasd_kick_sys100_slamming-1-b_m_p.wav lokey=36 hikey=36 end=27429 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\claps\wasd_clap_sys100_krak-2_s_p.wav lokey=37 hikey=37 end=9840 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\low & mid-frequency\wasd_snare_sys100_deep-meat_s_p.wav lokey=38 hikey=38 end=11056 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\percussion\blocks & cowbells\wasd_block_sys100_clave_m_t.wav lokey=39 hikey=39 end=7744 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\cymbals\open hats\wasd_op-hat_sys100_noise-choke_m_t.wav lokey=40 hikey=40 end=10504 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\imaginary-drums\hand\wasd_hand_sys100_deep-flex_s_v.wav lokey=41 hikey=41 end=32664 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_sys100_spot-on-b_s_p.wav lokey=42 hikey=42 end=6664 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\conga & bongo\conga\wasd_conga_sys100_short_s_v.wav lokey=43 hikey=43 end=13095 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\cymbals\closed hats\wasd_cl-hat_sys100_harsh-transient_s_v.wav lokey=44 hikey=44 end=13586 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\blocks & cowbells\wasd_block_sys100_clave-bounce-roll_m_p.wav lokey=45 hikey=45 end=17728 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\cymbals\crash & splash\wasd_crash_sys100_classic-noise_s_v.wav lokey=46 hikey=46 end=62080 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

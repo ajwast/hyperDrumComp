@@ -1,0 +1,58 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_106_simple-snap-1_m_p.wav lokey=36 hikey=36 end=13565 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_106_simple-snap-2_m_p.wav lokey=37 hikey=37 end=26401 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_106_simple-snap-3_m_p.wav lokey=38 hikey=38 end=26368 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_jp8_classic-short-1_s_p.wav lokey=39 hikey=39 end=11136 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_jp8_classic-short-2_s_p.wav lokey=40 hikey=40 end=10944 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_jp8_classic-short-3_s_p.wav lokey=41 hikey=41 end=13168 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_ob8_sweet-low-note_s_p.wav lokey=42 hikey=42 end=11032 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_odys_disco-bits_s_p.wav lokey=43 hikey=43 end=12560 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro1_alien-909-1_m_p.wav lokey=44 hikey=44 end=23840 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro1_alien-909-2_m_p.wav lokey=45 hikey=45 end=21568 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro1_fizz-transient-1_m_p.wav lokey=46 hikey=46 end=8240 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro1_fizz-transient-2_m_p.wav lokey=47 hikey=47 end=17616 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro1_laser-short-1_m_p.wav lokey=48 hikey=48 end=17648 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro1_laser-short-2_m_p.wav lokey=49 hikey=49 end=17584 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro1_laser-short-3_m_p.wav lokey=50 hikey=50 end=17599 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro5_crash-hit_m_p.wav lokey=51 hikey=51 end=12386 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro5_tight-1_m_p.wav lokey=52 hikey=52 end=11012 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro5_tight-2_m_p.wav lokey=53 hikey=53 end=9680 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro5_tight-3_m_p.wav lokey=54 hikey=54 end=10576 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro5_tight-4_m_p.wav lokey=55 hikey=55 end=17648 pitch_keycenter=55 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro5_tight-5_m_p.wav lokey=56 hikey=56 end=14048 pitch_keycenter=56 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro5_transient-1_m_p.wav lokey=57 hikey=57 end=5560 pitch_keycenter=57 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro5_transient-2_m_p.wav lokey=58 hikey=58 end=6079 pitch_keycenter=58 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_pro5_transient-3_m_p.wav lokey=59 hikey=59 end=5776 pitch_keycenter=59 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\toms\short toms\wasd_tom_sh09_hollow-mids_m_p.wav lokey=60 hikey=60 end=12320 pitch_keycenter=60 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

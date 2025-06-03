@@ -1,0 +1,32 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\kicks\thumping kicks\wasd_kick_jp8_complex-deep_s_p.wav lokey=35 hikey=35 end=26495 pitch_keycenter=35 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\kicks\classic kicks\wasd_kick_jp8_thick_round_s_v.wav lokey=36 hikey=36 end=30680 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\claps\wasd_clap_jp8_crunchy-b_s_v.wav lokey=37 hikey=37 end=17598 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\classic snares\wasd_snare_jp8_drum-machine_s_p.wav lokey=38 hikey=38 end=9248 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\rides\wasd_ride_jp8_classic-harmonic_s_p.wav lokey=39 hikey=39 end=94528 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\percussion\pops, snaps & rim shots\wasd_rim_jp8_muffled_v.wav lokey=40 hikey=40 end=15530 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\conga & bongo\conga\wasd_conga_jp8_tom-cong_s_p.wav lokey=41 hikey=41 end=21816 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_jp8_classic_metallic-2_s_p.wav lokey=42 hikey=42 end=10528 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\mallet\wasd_mallet_jp8_tech-dark_s_p.wav lokey=43 hikey=43 end=39680 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\closed hats\wasd_cl-hat_jp8_noise-1_s_p.wav lokey=44 hikey=44 end=13184 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\pops, snaps & rim shots\wasd_pop_jp8_wood-pop-1_s_p.wav lokey=45 hikey=45 end=13200 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\exotic\wasd_exotic_jp8_evocative-chime_s_p.wav lokey=46 hikey=46 end=326143 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

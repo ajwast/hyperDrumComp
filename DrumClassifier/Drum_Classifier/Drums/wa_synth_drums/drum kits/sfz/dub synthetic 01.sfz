@@ -1,0 +1,32 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\special processed drums\bass\bass bombs\wasd_bass_sh09_long-bomb_s_v.wav lokey=35 hikey=35 end=104017 pitch_keycenter=35 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\kicks\deep kicks\wasd_kick_pro1_classic-deep_m_t2.wav lokey=36 hikey=36 end=20116 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\percussion\pops, snaps & rim shots\wasd_rim_sys100_blip-b_m_t.wav lokey=37 hikey=37 end=6412 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\snares\classic snares\wasd_snare_ms20_sweet-mids_m_t.wav lokey=38 hikey=38 end=14064 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\claps\wasd_clap_jp8_classic-nice_s_v.wav lokey=39 hikey=39 end=18081 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\snares\classic snares\wasd_snare_ms20_sweet-mids_m_t2.wav lokey=40 hikey=40 end=14112 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\percussion\pops, snaps & rim shots\wasd_snap_ms20_click-bounce-b_s_v.wav lokey=41 hikey=41 end=52829 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\cymbals\closed hats\wasd_cl-hat_ms20_noise-thick-fat_s_v.wav lokey=42 hikey=42 end=15202 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\percussion\pops, snaps & rim shots\wasd_snap_odys_pulse_m_t2.wav lokey=43 hikey=43 end=5837 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\cymbals\closed hats\wasd_cl-hat_odys_classic-noise_s_v.wav lokey=44 hikey=44 end=9931 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\percussion\pops, snaps & rim shots\wasd_rim_pro5_meaty-1_s_v.wav lokey=45 hikey=45 end=11197 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\cymbals\crash & splash\wasd_splash_odys_wet-grain_s_v.wav lokey=46 hikey=46 end=48137 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

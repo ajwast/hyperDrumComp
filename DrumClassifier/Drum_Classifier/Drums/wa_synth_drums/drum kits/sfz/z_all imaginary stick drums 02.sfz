@@ -1,0 +1,128 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_ms20_mid-bass-tone_m_p.wav lokey=36 hikey=36 end=9368 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_ms20_mid-punch_m_p.wav lokey=37 hikey=37 end=11584 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_ms20_techno-chord-1_s_p.wav lokey=38 hikey=38 end=8808 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_ms20_techno-chord-2_s_p.wav lokey=39 hikey=39 end=9776 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_ms20_techno-chord-2-b_m_p.wav lokey=40 hikey=40 end=8808 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_ms20_techno-chord-3_s_p.wav lokey=41 hikey=41 end=8783 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_ob8_noise-pulse-1_s_p.wav lokey=42 hikey=42 end=8736 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_ob8_noise-pulse-1-b_s_p.wav lokey=43 hikey=43 end=8639 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_ob8_noise-pulse-2_s_p.wav lokey=44 hikey=44 end=8816 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_acidic-metal_m_p.wav lokey=45 hikey=45 end=10177 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_banshee-1_m_p.wav lokey=46 hikey=46 end=11016 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_banshee-2_m_p.wav lokey=47 hikey=47 end=10512 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_boxy-chord_m_p.wav lokey=48 hikey=48 end=8768 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_choked-bell_s_p.wav lokey=49 hikey=49 end=6824 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_eastern-skin-1_s_p.wav lokey=50 hikey=50 end=35072 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_eastern-skin-2_s_p.wav lokey=51 hikey=51 end=35296 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_eastern-skin-3_s_p.wav lokey=52 hikey=52 end=35360 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_ethnic-metal-1_m_p.wav lokey=53 hikey=53 end=29120 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_ethnic-metal-2_m_p.wav lokey=54 hikey=54 end=29248 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_gleetch-1_m_p.wav lokey=55 hikey=55 end=22144 pitch_keycenter=55 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_gleetch-2_m_p.wav lokey=56 hikey=56 end=21952 pitch_keycenter=56 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_noise-flex-1_m_p.wav lokey=57 hikey=57 end=19390 pitch_keycenter=57 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_noise-flex-2_m_p.wav lokey=58 hikey=58 end=30592 pitch_keycenter=58 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_torque-tone_s_p.wav lokey=59 hikey=59 end=11008 pitch_keycenter=59 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_odys_tuned-noise_m_p.wav lokey=60 hikey=60 end=17680 pitch_keycenter=60 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro1_ceramic_s_p.wav lokey=61 hikey=61 end=11040 pitch_keycenter=61 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro1_elastic-bounce_m_p.wav lokey=62 hikey=62 end=11168 pitch_keycenter=62 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro1_fm-noise_m_p.wav lokey=63 hikey=63 end=18384 pitch_keycenter=63 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro1_heavy-box-flex_m_p.wav lokey=64 hikey=64 end=18560 pitch_keycenter=64 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro1_pulse-to-bass_m_p.wav lokey=65 hikey=65 end=15515 pitch_keycenter=65 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro1_synth-bounce_m_p.wav lokey=66 hikey=66 end=8882 pitch_keycenter=66 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_complex-pulse_s_p.wav lokey=67 hikey=67 end=16896 pitch_keycenter=67 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_complex-pulse-b_s_p.wav lokey=68 hikey=68 end=18880 pitch_keycenter=68 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_fm-strike_m_p.wav lokey=69 hikey=69 end=13968 pitch_keycenter=69 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_fuzz-1_m_p.wav lokey=70 hikey=70 end=8864 pitch_keycenter=70 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_fuzz-2_m_p.wav lokey=71 hikey=71 end=9600 pitch_keycenter=71 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_fuzz-3_m_p.wav lokey=72 hikey=72 end=10528 pitch_keycenter=72 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_metallic-ripple-1_m_p.wav lokey=73 hikey=73 end=16160 pitch_keycenter=73 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_metallic-ripple-2_m_p.wav lokey=74 hikey=74 end=15360 pitch_keycenter=74 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_robot-tone_m_p.wav lokey=75 hikey=75 end=39872 pitch_keycenter=75 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_rubber-room-1_m_p.wav lokey=76 hikey=76 end=15840 pitch_keycenter=76 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_rubber-room-2_m_p.wav lokey=77 hikey=77 end=17248 pitch_keycenter=77 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_sheet-metal-1_m_p.wav lokey=78 hikey=78 end=14592 pitch_keycenter=78 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_sheet-metal-2_m_p.wav lokey=79 hikey=79 end=12832 pitch_keycenter=79 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_pro5_sheet-metal-3_m_p.wav lokey=80 hikey=80 end=20096 pitch_keycenter=80 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_burst-smack_s_p.wav lokey=81 hikey=81 end=18910 pitch_keycenter=81 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_burst-smack-b_m_p.wav lokey=82 hikey=82 end=21536 pitch_keycenter=82 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_cute-pop_s_p.wav lokey=83 hikey=83 end=13216 pitch_keycenter=83 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_cute-snare-1_s_p.wav lokey=84 hikey=84 end=13232 pitch_keycenter=84 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_cute-snare-2_s_p.wav lokey=85 hikey=85 end=22016 pitch_keycenter=85 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_flexing-drum_s_p.wav lokey=86 hikey=86 end=41600 pitch_keycenter=86 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_fm-metal_s_p.wav lokey=87 hikey=87 end=17766 pitch_keycenter=87 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_hollow-smack_m_p.wav lokey=88 hikey=88 end=21920 pitch_keycenter=88 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_multiples-1_s_p.wav lokey=89 hikey=89 end=22048 pitch_keycenter=89 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_multiples-2_s_p.wav lokey=90 hikey=90 end=28160 pitch_keycenter=90 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_noise-slam_m_p.wav lokey=91 hikey=91 end=20608 pitch_keycenter=91 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_rich-discord_s_p.wav lokey=92 hikey=92 end=26528 pitch_keycenter=92 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_squip-metal-1_s_p.wav lokey=93 hikey=93 end=8800 pitch_keycenter=93 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_squip-metal-2_s_p.wav lokey=94 hikey=94 end=36512 pitch_keycenter=94 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\imaginary-drums\stick\wasd_stick_sys100_ultra-rough_m_p.wav lokey=95 hikey=95 end=21184 pitch_keycenter=95 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

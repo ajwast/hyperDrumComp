@@ -1,0 +1,32 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\kicks\deep kicks\wasd_kick_pro5_bass-flex-1_m_p.wav lokey=35 hikey=35 end=28320 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\deep kicks\wasd_kick_jp8_uber-deep_s_p.wav lokey=36 hikey=36 end=26944 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\claps\wasd_clap_jp8_fast-fade_s_p.wav lokey=37 hikey=37 end=11296 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\smacks\wasd_snare_odys_grainy-smack_m_p.wav lokey=38 hikey=38 end=18366 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\claps\wasd_clap_jp8_snap-1-b_s_p.wav lokey=39 hikey=39 end=13120 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\smacks\wasd_snare_ms20_snap-smack_m_p.wav lokey=40 hikey=40 end=20416 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\toms\unusual toms\wasd_tom_ob8_sync-bass_s_v.wav lokey=41 hikey=41 end=52511 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\cymbals\closed hats\wasd_cl-hat_odys_classic-hat_s_v.wav lokey=42 hikey=42 end=14396 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\percussion\pops, snaps & rim shots\wasd_pop_mini_mini-pops_s_v.wav lokey=43 hikey=43 end=13087 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\cymbals\closed hats\wasd_cl-hat_odys_gritty-glitch_s_v.wav lokey=44 hikey=44 end=15710 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\percussion\shakers\wasd_shaker_sh09_soft-noise-b_s_v.wav lokey=45 hikey=45 end=30806 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\special processed drums\cymbals\crash & splash\wasd_crash_sh09_noise-b_s_v.wav lokey=46 hikey=46 end=95473 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

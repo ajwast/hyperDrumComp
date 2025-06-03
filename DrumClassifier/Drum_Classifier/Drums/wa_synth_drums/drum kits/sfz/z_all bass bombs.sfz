@@ -1,0 +1,46 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_106_808-love_m_p.wav lokey=36 hikey=36 end=215803 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_106_distorted-bomb_m_p.wav lokey=37 hikey=37 end=253266 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_106_falling-1_s_p.wav lokey=38 hikey=38 end=98944 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_106_falling-2_s_p.wav lokey=39 hikey=39 end=101376 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_jp8_tone-boom_s_p.wav lokey=40 hikey=40 end=328090 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_jp8_tone-boom_so-deep_s_p.wav lokey=41 hikey=41 end=252672 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_mini_detonate_m_p.wav lokey=42 hikey=42 end=48512 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_mini_phat-fall_s_p.wav lokey=43 hikey=43 end=89372 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_ms20_harmonic-modulated-1_m_p.wav lokey=44 hikey=44 end=117504 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_ms20_harmonic-modulated-2_m_p.wav lokey=45 hikey=45 end=117640 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_ms20_old-skool-wobbles-1_s_p.wav lokey=46 hikey=46 end=120064 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_ms20_old-skool-wobbles-2_m_p.wav lokey=47 hikey=47 end=567296 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_odys_click+richness_m_p.wav lokey=48 hikey=48 end=54784 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_odys_drop-sub_m_p.wav lokey=49 hikey=49 end=68450 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_odys_error-wave_s_p.wav lokey=50 hikey=50 end=61922 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_pro1_rich-pwm_m_p.wav lokey=51 hikey=51 end=84480 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_pro5_soft-tone_m_p.wav lokey=52 hikey=52 end=209807 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_pro5_thick-bomb-short_m_p.wav lokey=53 hikey=53 end=38848 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\bass bombs\wasd_bass_sh09_long-bomb_m_p.wav lokey=54 hikey=54 end=99839 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

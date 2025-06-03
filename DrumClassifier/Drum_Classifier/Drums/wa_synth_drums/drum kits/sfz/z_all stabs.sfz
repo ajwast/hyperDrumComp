@@ -1,0 +1,98 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_jp8_critical-discord_s_p.wav lokey=36 hikey=36 end=35168 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_jp8_critical-low_s_p.wav lokey=37 hikey=37 end=33856 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_jp8_dissonant-chime-1_s_p.wav lokey=38 hikey=38 end=35264 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_jp8_dissonant-chime-2_s_p.wav lokey=39 hikey=39 end=30880 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_jp8_dissonant-chime-2-b_s_p.wav lokey=40 hikey=40 end=26464 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_jp8_harmonic-plastic_s_p.wav lokey=41 hikey=41 end=105600 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_jp8_metalic-chord_s_p.wav lokey=42 hikey=42 end=35040 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_classic-1_m_p.wav lokey=43 hikey=43 end=13120 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_classic-2_m_p.wav lokey=44 hikey=44 end=14032 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_dusty-1_m_p.wav lokey=45 hikey=45 end=22048 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_dusty-2_m_p.wav lokey=46 hikey=46 end=21824 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_dusty-3_m_p.wav lokey=47 hikey=47 end=20384 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_dusty-4_m_p.wav lokey=48 hikey=48 end=17632 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_dusty-5_m_p.wav lokey=49 hikey=49 end=18464 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_dusty-deep_m_p.wav lokey=50 hikey=50 end=22336 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_dusty-filth_m_p.wav lokey=51 hikey=51 end=9632 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_dusty-soft-1_m_p.wav lokey=52 hikey=52 end=34944 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_dusty-soft-2_m_p.wav lokey=53 hikey=53 end=57280 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_future-tek_m_p.wav lokey=54 hikey=54 end=17104 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-1_m_p.wav lokey=55 hikey=55 end=14064 pitch_keycenter=55 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-2_m_p.wav lokey=56 hikey=56 end=11360 pitch_keycenter=56 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-3_m_p.wav lokey=57 hikey=57 end=11312 pitch_keycenter=57 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-4_m_p.wav lokey=58 hikey=58 end=14784 pitch_keycenter=58 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-5_m_p.wav lokey=59 hikey=59 end=13440 pitch_keycenter=59 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-6_m_p.wav lokey=60 hikey=60 end=12208 pitch_keycenter=60 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-7_m_p.wav lokey=61 hikey=61 end=11440 pitch_keycenter=61 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-8_m_p.wav lokey=62 hikey=62 end=11408 pitch_keycenter=62 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-9_m_p.wav lokey=63 hikey=63 end=11056 pitch_keycenter=63 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-10_m_p.wav lokey=64 hikey=64 end=14080 pitch_keycenter=64 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-11_m_p.wav lokey=65 hikey=65 end=13296 pitch_keycenter=65 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_perc-chord-12_m_p.wav lokey=66 hikey=66 end=14176 pitch_keycenter=66 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_mini_red-chord_m_p.wav lokey=67 hikey=67 end=39488 pitch_keycenter=67 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_ob8_house-chord-1_s_p.wav lokey=68 hikey=68 end=40064 pitch_keycenter=68 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_ob8_house-chord-2_s_p.wav lokey=69 hikey=69 end=42336 pitch_keycenter=69 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_ob8_house-chord-3_s_p.wav lokey=70 hikey=70 end=43872 pitch_keycenter=70 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_ob8_house-chord-4_s_p.wav lokey=71 hikey=71 end=40704 pitch_keycenter=71 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_ob8_house-chord-5_s_p.wav lokey=72 hikey=72 end=43648 pitch_keycenter=72 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_ob8_snap-house-chord_s_p.wav lokey=73 hikey=73 end=35296 pitch_keycenter=73 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_pro5_sheet-metal-1_m_p.wav lokey=74 hikey=74 end=16637 pitch_keycenter=74 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_pro5_sheet-metal-2_m_p.wav lokey=75 hikey=75 end=16928 pitch_keycenter=75 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_pro5_surreal-1_m_p.wav lokey=76 hikey=76 end=16000 pitch_keycenter=76 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_pro5_surreal-2_s_p.wav lokey=77 hikey=77 end=21952 pitch_keycenter=77 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_pro5_surreal-3_m_p.wav lokey=78 hikey=78 end=16576 pitch_keycenter=78 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_sys100_hard-metal-1_m_p.wav lokey=79 hikey=79 end=24928 pitch_keycenter=79 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\stabs\wasd_stab_sys100_hard-metal-2_s_p.wav lokey=80 hikey=80 end=27008 pitch_keycenter=80 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

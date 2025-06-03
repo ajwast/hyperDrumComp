@@ -1,0 +1,72 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_dutch-sub_m_p.wav lokey=36 hikey=36 end=55695 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_house-sub-1_m_p.wav lokey=37 hikey=37 end=94287 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_house-sub-2_m_p.wav lokey=38 hikey=38 end=113564 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_house-sub-3_m_p.wav lokey=39 hikey=39 end=136273 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_old-skool_m_p.wav lokey=40 hikey=40 end=25774 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_opal-dub_m_p.wav lokey=41 hikey=41 end=64141 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_saturated-1_m_p.wav lokey=42 hikey=42 end=93059 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_saturated-2_m_p.wav lokey=43 hikey=43 end=79792 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_sub-boom-1_m_p.wav lokey=44 hikey=44 end=48512 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_sub-boom-2_m_p.wav lokey=45 hikey=45 end=43968 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_sub-chime_m_p.wav lokey=46 hikey=46 end=113195 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_switches-lower_m_p.wav lokey=47 hikey=47 end=37993 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_106_wobble-bass_m_p.wav lokey=48 hikey=48 end=65344 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_mini_heavy-note_m_p.wav lokey=49 hikey=49 end=44224 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_mini_sub-suck_m_p.wav lokey=50 hikey=50 end=11008 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_ms20_sub-hit_m_p.wav lokey=51 hikey=51 end=25856 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_odys_bass-dukt_m_p.wav lokey=52 hikey=52 end=27043 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_odys_gated-sub_m_p.wav lokey=53 hikey=53 end=22032 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_odys_heavy-texture_m_p.wav lokey=54 hikey=54 end=99366 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_odys_hollow-drop_m_p.wav lokey=55 hikey=55 end=62390 pitch_keycenter=55 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_odys_lofi-dubber_m_p.wav lokey=56 hikey=56 end=43098 pitch_keycenter=56 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_odys_sub-chime-1_m_p.wav lokey=57 hikey=57 end=46665 pitch_keycenter=57 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_odys_sub-chime-2_m_p.wav lokey=58 hikey=58 end=51719 pitch_keycenter=58 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_odys_wob_m_p.wav lokey=59 hikey=59 end=7584 pitch_keycenter=59 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_pro1_sub-bomb-1_m_p.wav lokey=60 hikey=60 end=109824 pitch_keycenter=60 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_pro1_sub-bomb-2_m_p.wav lokey=61 hikey=61 end=95231 pitch_keycenter=61 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_pro1_sub-bomb-3_m_p.wav lokey=62 hikey=62 end=74688 pitch_keycenter=62 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_pro5_kick-sub-bomb_m_p.wav lokey=63 hikey=63 end=182449 pitch_keycenter=63 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_pro5_thick-sub-bomb_m_p.wav lokey=64 hikey=64 end=33344 pitch_keycenter=64 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_sh09_grind_m_p.wav lokey=65 hikey=65 end=21920 pitch_keycenter=65 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_sh09_trouser-shaker_s_p.wav lokey=66 hikey=66 end=17648 pitch_keycenter=66 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\sub bass\wasd_bass_sh09_trouser-shaker-b_m_p.wav lokey=67 hikey=67 end=33312 pitch_keycenter=67 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

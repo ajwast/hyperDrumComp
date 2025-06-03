@@ -1,0 +1,36 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_106_dirt-saw_m_p.wav lokey=36 hikey=36 end=17568 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_106_mid-note_s_p.wav lokey=37 hikey=37 end=17632 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_106_noise+square_m_p.wav lokey=38 hikey=38 end=26368 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_106_perc-bass_m_p.wav lokey=39 hikey=39 end=30840 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_mini_pulsar-1_m_p.wav lokey=40 hikey=40 end=36672 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_mini_pulsar-2_m_p.wav lokey=41 hikey=41 end=21024 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_ms20_deeyow_m_p.wav lokey=42 hikey=42 end=17656 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_ms20_rubber-knock_m_p.wav lokey=43 hikey=43 end=17024 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_ms20_rubber-metal_m_p.wav lokey=44 hikey=44 end=32384 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_ms20_the-fatness_m_p.wav lokey=45 hikey=45 end=41152 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_ob8_ceramic-5ths-1_s_p.wav lokey=46 hikey=46 end=21824 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_ob8_ceramic-5ths-2_s_p.wav lokey=47 hikey=47 end=22080 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_odys_filth-saw_m_p.wav lokey=48 hikey=48 end=13810 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\bass\percussive bass\wasd_bass_pro1_texture-hit_m_p.wav lokey=49 hikey=49 end=13072 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

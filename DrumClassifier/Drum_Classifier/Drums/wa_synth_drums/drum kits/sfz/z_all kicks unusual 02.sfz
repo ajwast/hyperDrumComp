@@ -1,0 +1,146 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_robo-flex_m_p.wav lokey=36 hikey=36 end=45667 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_rough-fm-drop-1_m_p.wav lokey=37 hikey=37 end=23840 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_rough-fm-drop-2_m_p.wav lokey=38 hikey=38 end=26240 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_rough-note_m_p.wav lokey=39 hikey=39 end=17705 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_rough-pulse_m_p.wav lokey=40 hikey=40 end=27968 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_rough-pulse-drop_m_p.wav lokey=41 hikey=41 end=27424 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_rubber-1_m_p.wav lokey=42 hikey=42 end=26464 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_rubber-2_m_p.wav lokey=43 hikey=43 end=28416 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_textured-fm_m_p.wav lokey=44 hikey=44 end=22112 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_thump-tone_m_p.wav lokey=45 hikey=45 end=21952 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_tunnel_m_p.wav lokey=46 hikey=46 end=80064 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_pro5_zippy_m_p.wav lokey=47 hikey=47 end=19552 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_big-round_m_p.wav lokey=48 hikey=48 end=21952 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_broken-deep_m_p.wav lokey=49 hikey=49 end=21120 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_churned_s_p.wav lokey=50 hikey=50 end=28425 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_churned-b_s_p.wav lokey=51 hikey=51 end=21888 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_click-square_m_p.wav lokey=52 hikey=52 end=34944 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_heart-beat_m_p.wav lokey=53 hikey=53 end=35952 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_mid-tone_m_p.wav lokey=54 hikey=54 end=20222 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_mid-tone-b_m_p.wav lokey=55 hikey=55 end=21984 pitch_keycenter=55 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_overdrive-bomb_m_p.wav lokey=56 hikey=56 end=42592 pitch_keycenter=56 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_skull-hammer_m_p.wav lokey=57 hikey=57 end=11011 pitch_keycenter=57 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_smashed-broken-deep_s_p.wav lokey=58 hikey=58 end=34912 pitch_keycenter=58 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_smashed-broken-deep-b_s_p.wav lokey=59 hikey=59 end=32320 pitch_keycenter=59 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_soft_mid-tone-bomb_m_p.wav lokey=60 hikey=60 end=61304 pitch_keycenter=60 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_soft_mid-tone-bomb-b_m_p.wav lokey=61 hikey=61 end=56448 pitch_keycenter=61 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_soft-n-subby_m_p.wav lokey=62 hikey=62 end=21184 pitch_keycenter=62 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sh09_super-mid-tone_m_p.wav lokey=63 hikey=63 end=19648 pitch_keycenter=63 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_choked-open-hat_s_p.wav lokey=64 hikey=64 end=14928 pitch_keycenter=64 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_click-deep-1_m_p.wav lokey=65 hikey=65 end=23680 pitch_keycenter=65 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_click-deep-2_m_p.wav lokey=66 hikey=66 end=44224 pitch_keycenter=66 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_click-deep-3_m_p.wav lokey=67 hikey=67 end=43872 pitch_keycenter=67 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_deep-detune_m_p.wav lokey=68 hikey=68 end=42848 pitch_keycenter=68 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_deep-detune-b_m_p.wav lokey=69 hikey=69 end=50592 pitch_keycenter=69 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_deep-puff_s_p.wav lokey=70 hikey=70 end=21824 pitch_keycenter=70 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_deep-snare_s_p.wav lokey=71 hikey=71 end=26368 pitch_keycenter=71 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_detune-vibrate-1_m_p.wav lokey=72 hikey=72 end=21568 pitch_keycenter=72 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_detune-vibrate-2_m_p.wav lokey=73 hikey=73 end=20640 pitch_keycenter=73 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_detune-vibrate-2-b_m_p.wav lokey=74 hikey=74 end=65408 pitch_keycenter=74 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_detune-vibrate-3_m_p.wav lokey=75 hikey=75 end=65792 pitch_keycenter=75 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_detune-vibrate-3-b_m_p.wav lokey=76 hikey=76 end=23264 pitch_keycenter=76 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_hollow-tube_m_p.wav lokey=77 hikey=77 end=20000 pitch_keycenter=77 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_loose-strings_m_p.wav lokey=78 hikey=78 end=17680 pitch_keycenter=78 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_muffled-overgain_m_p.wav lokey=79 hikey=79 end=27776 pitch_keycenter=79 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_pluck-metal_m_p.wav lokey=80 hikey=80 end=21344 pitch_keycenter=80 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_rough_m_p.wav lokey=81 hikey=81 end=19696 pitch_keycenter=81 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_round-vibrate_m_p.wav lokey=82 hikey=82 end=22016 pitch_keycenter=82 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_round-vibrate-b_m_p.wav lokey=83 hikey=83 end=21920 pitch_keycenter=83 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_round-vibrate-c_m_p.wav lokey=84 hikey=84 end=18800 pitch_keycenter=84 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_rubber-squip_m_p.wav lokey=85 hikey=85 end=13119 pitch_keycenter=85 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_texture-vibrate_m_p.wav lokey=86 hikey=86 end=65408 pitch_keycenter=86 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_texture-vibrate-b_m_p.wav lokey=87 hikey=87 end=26400 pitch_keycenter=87 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tone-snare_s_p.wav lokey=88 hikey=88 end=32384 pitch_keycenter=88 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-1_m_p.wav lokey=89 hikey=89 end=22080 pitch_keycenter=89 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-2_m_p.wav lokey=90 hikey=90 end=14016 pitch_keycenter=90 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-click_m_p.wav lokey=91 hikey=91 end=19856 pitch_keycenter=91 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-click-b_m_p.wav lokey=92 hikey=92 end=19072 pitch_keycenter=92 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-deep_m_p.wav lokey=93 hikey=93 end=8704 pitch_keycenter=93 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-drop_m_p.wav lokey=94 hikey=94 end=13200 pitch_keycenter=94 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-drop-b_m_p.wav lokey=95 hikey=95 end=14128 pitch_keycenter=95 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-flex_m_p.wav lokey=96 hikey=96 end=12320 pitch_keycenter=96 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-hollow-b_m_p.wav lokey=97 hikey=97 end=19808 pitch_keycenter=97 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-short_m_p.wav lokey=98 hikey=98 end=10432 pitch_keycenter=98 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-string-1_m_p.wav lokey=99 hikey=99 end=26432 pitch_keycenter=99 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-string-2_m_p.wav lokey=100 hikey=100 end=15521 pitch_keycenter=100 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_tube-string-3_m_p.wav lokey=101 hikey=101 end=17696 pitch_keycenter=101 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_vibrating-string_m_p.wav lokey=102 hikey=102 end=23648 pitch_keycenter=102 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_woody-hollow_m_p.wav lokey=103 hikey=103 end=27456 pitch_keycenter=103 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\kicks\unusual kicks\wasd_kick_sys100_woody-hollow-b_m_p.wav lokey=104 hikey=104 end=17584 pitch_keycenter=104 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

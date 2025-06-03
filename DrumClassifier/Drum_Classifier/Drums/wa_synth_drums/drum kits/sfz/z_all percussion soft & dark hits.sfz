@@ -1,0 +1,36 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_jp8_crash-bass-complex_s_p.wav lokey=36 hikey=36 end=350720 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_jp8_crash-complex_s_p.wav lokey=37 hikey=37 end=315207 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_jp8_metal-deep-flex_s_p.wav lokey=38 hikey=38 end=35296 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_jp8_rubber-metal-flex_s_p.wav lokey=39 hikey=39 end=34368 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_mini_metallic-tone_m_p.wav lokey=40 hikey=40 end=42944 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_ms20_spooky-bass_m_p.wav lokey=41 hikey=41 end=44704 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_pro1_discord-mids_m_p.wav lokey=42 hikey=42 end=48064 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_pro5_distant-fm_m_p.wav lokey=43 hikey=43 end=24192 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_pro5_sync-flex-1_m_p.wav lokey=44 hikey=44 end=36640 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_pro5_sync-flex-2_m_p.wav lokey=45 hikey=45 end=38784 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_pro5_sync-thump-1_m_p.wav lokey=46 hikey=46 end=20544 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_pro5_sync-thump-2_m_p.wav lokey=47 hikey=47 end=39584 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_pro5_sync-thump-3_m_p.wav lokey=48 hikey=48 end=41152 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\soft & dark hits\wasd_s-dark_sys100_dissonant_s_p.wav lokey=49 hikey=49 end=109952 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

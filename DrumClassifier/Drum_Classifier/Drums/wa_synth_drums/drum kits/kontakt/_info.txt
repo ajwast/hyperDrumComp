@@ -1,0 +1,1 @@
+All patches will work in Kontakt 2.0 and above.

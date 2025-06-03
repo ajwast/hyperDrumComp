@@ -1,0 +1,156 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_106_noise-filtered-1_m_p.wav lokey=36 hikey=36 end=16032 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_106_noise-filtered-2_m_p.wav lokey=37 hikey=37 end=16613 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_jp8_noise-hit_s_p.wav lokey=38 hikey=38 end=13072 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_mini_carnival_m_p.wav lokey=39 hikey=39 end=9208 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_mini_carnival-b_m_p.wav lokey=40 hikey=40 end=8336 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_mini_just-noise_m_p.wav lokey=41 hikey=41 end=13232 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_ms20_broken_m_p.wav lokey=42 hikey=42 end=8304 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_odys_extended-ramp_s_p.wav lokey=43 hikey=43 end=25680 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_odys_resonant-noise_m_p.wav lokey=44 hikey=44 end=13792 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_odys_roughness_s_p.wav lokey=45 hikey=45 end=12672 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_odys_slammin-noise-1_m_p.wav lokey=46 hikey=46 end=13263 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro1_bright-noise-1_s_p.wav lokey=47 hikey=47 end=12111 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro1_bright-noise-2_m_p.wav lokey=48 hikey=48 end=11072 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro1_noise-bloom_s_p.wav lokey=49 hikey=49 end=13647 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro1_noise-harsh_s_p.wav lokey=50 hikey=50 end=15296 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro1_noise-harsh-b_m_p.wav lokey=51 hikey=51 end=12192 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro1_steam-spank_m_p.wav lokey=52 hikey=52 end=12856 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro1_steam-spank-b_m_p.wav lokey=53 hikey=53 end=12432 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro1_whole-noise_m_p.wav lokey=54 hikey=54 end=9952 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_cane-1_s_p.wav lokey=55 hikey=55 end=20688 pitch_keycenter=55 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_cane-ice_m_p.wav lokey=56 hikey=56 end=41664 pitch_keycenter=56 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_filter-smack-1_m_p.wav lokey=57 hikey=57 end=17472 pitch_keycenter=57 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_filter-smack-1-b_m_p.wav lokey=58 hikey=58 end=13808 pitch_keycenter=58 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_filter-smack-2_m_p.wav lokey=59 hikey=59 end=13824 pitch_keycenter=59 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_filter-smack-2-b_m_p.wav lokey=60 hikey=60 end=14336 pitch_keycenter=60 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_filter-smack-2-c_s_p.wav lokey=61 hikey=61 end=12480 pitch_keycenter=61 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_filtered-tail_s_p.wav lokey=62 hikey=62 end=31872 pitch_keycenter=62 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_gated_s_p.wav lokey=63 hikey=63 end=13312 pitch_keycenter=63 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_narrow-cane_m_p.wav lokey=64 hikey=64 end=24384 pitch_keycenter=64 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_noise-filtered-b_m_p.wav lokey=65 hikey=65 end=15552 pitch_keycenter=65 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_noise-hit_m_p.wav lokey=66 hikey=66 end=13184 pitch_keycenter=66 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_noise-low-chorus_s_p.wav lokey=67 hikey=67 end=24768 pitch_keycenter=67 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_noise-low-smack_s_p.wav lokey=68 hikey=68 end=24480 pitch_keycenter=68 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_steam-cane_s_p.wav lokey=69 hikey=69 end=22963 pitch_keycenter=69 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_steam-gated_s_p.wav lokey=70 hikey=70 end=14350 pitch_keycenter=70 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_zipper-clap_s_p.wav lokey=71 hikey=71 end=23809 pitch_keycenter=71 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_pro5_zipper-clap-b_s_p.wav lokey=72 hikey=72 end=39808 pitch_keycenter=72 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sh09_noise_m_p.wav lokey=73 hikey=73 end=11024 pitch_keycenter=73 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sh09_noise-b_m_p.wav lokey=74 hikey=74 end=13280 pitch_keycenter=74 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sh09_noiseburst_m_p.wav lokey=75 hikey=75 end=9696 pitch_keycenter=75 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_biscuit-tin-1_m_p.wav lokey=76 hikey=76 end=19360 pitch_keycenter=76 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_biscuit-tin-2_s_p.wav lokey=77 hikey=77 end=17744 pitch_keycenter=77 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_burst-smack-1_s_p.wav lokey=78 hikey=78 end=19407 pitch_keycenter=78 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_burst-smack-1-b_s_p.wav lokey=79 hikey=79 end=17775 pitch_keycenter=79 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_burst-smack-2_s_p.wav lokey=80 hikey=80 end=17103 pitch_keycenter=80 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_cane_s_p.wav lokey=81 hikey=81 end=17904 pitch_keycenter=81 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_cane-b_s_p.wav lokey=82 hikey=82 end=20893 pitch_keycenter=82 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_click-sculpted-noise_m_p.wav lokey=83 hikey=83 end=17680 pitch_keycenter=83 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_crash_m_p.wav lokey=84 hikey=84 end=26400 pitch_keycenter=84 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_fat_s_p.wav lokey=85 hikey=85 end=16640 pitch_keycenter=85 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_foil_m_p.wav lokey=86 hikey=86 end=13280 pitch_keycenter=86 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_foil-b_s_p.wav lokey=87 hikey=87 end=13280 pitch_keycenter=87 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_gated-noise-1_m_p.wav lokey=88 hikey=88 end=11584 pitch_keycenter=88 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_gated-noise-2_m_p.wav lokey=89 hikey=89 end=12304 pitch_keycenter=89 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_noise-bite_m_p.wav lokey=90 hikey=90 end=13232 pitch_keycenter=90 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_noise-bite-b_m_p.wav lokey=91 hikey=91 end=16704 pitch_keycenter=91 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_noise-burst_m_p.wav lokey=92 hikey=92 end=8808 pitch_keycenter=92 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_noise-layers_s_p.wav lokey=93 hikey=93 end=18546 pitch_keycenter=93 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_noise-tone_s_p.wav lokey=94 hikey=94 end=21952 pitch_keycenter=94 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_paper-crack_m_p.wav lokey=95 hikey=95 end=18432 pitch_keycenter=95 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_paper-crack-b_s_p.wav lokey=96 hikey=96 end=18432 pitch_keycenter=96 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_paper-smack-1_s_p.wav lokey=97 hikey=97 end=14064 pitch_keycenter=97 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_paper-smack-1-b_m_p.wav lokey=98 hikey=98 end=17696 pitch_keycenter=98 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_paper-smack-2_s_p.wav lokey=99 hikey=99 end=14064 pitch_keycenter=99 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_paper-smack-2-b_m_p.wav lokey=100 hikey=100 end=17616 pitch_keycenter=100 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_paper-smash-1_m_p.wav lokey=101 hikey=101 end=22030 pitch_keycenter=101 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_paper-smash-2_m_p.wav lokey=102 hikey=102 end=17568 pitch_keycenter=102 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_puff_s_p.wav lokey=103 hikey=103 end=13224 pitch_keycenter=103 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_puff-b_s_p.wav lokey=104 hikey=104 end=9304 pitch_keycenter=104 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_short_m_p.wav lokey=105 hikey=105 end=17600 pitch_keycenter=105 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_shuffle_m_p.wav lokey=106 hikey=106 end=11047 pitch_keycenter=106 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_smack-loose-1_s_p.wav lokey=107 hikey=107 end=22144 pitch_keycenter=107 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_smack-loose-2_s_p.wav lokey=108 hikey=108 end=28704 pitch_keycenter=108 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\snares\noise snares\wasd_snare_sys100_smooth-noise_s_p.wav lokey=109 hikey=109 end=13248 pitch_keycenter=109 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

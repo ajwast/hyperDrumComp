@@ -1,0 +1,118 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_106_flyng-noise_s_p.wav lokey=36 hikey=36 end=264611 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_alien-chime_s_p.wav lokey=37 hikey=37 end=131567 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_buzz-splash_s_p.wav lokey=38 hikey=38 end=96512 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_ceramic-beauty_s_p.wav lokey=39 hikey=39 end=234752 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_crystal-harmony_s_p.wav lokey=40 hikey=40 end=139904 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_crystal-mids_s_p.wav lokey=41 hikey=41 end=83648 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_dark-harmony_s_p.wav lokey=42 hikey=42 end=197888 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_delirious-1_s_p.wav lokey=43 hikey=43 end=210211 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_delirious-2_s_p.wav lokey=44 hikey=44 end=317952 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_dissonant-modulated_s_p.wav lokey=45 hikey=45 end=123264 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_harmonic-fizz_s_p.wav lokey=46 hikey=46 end=131552 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_harmonic-grain-1_s_p.wav lokey=47 hikey=47 end=181120 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_harmonic-grain-2_s_p.wav lokey=48 hikey=48 end=176256 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_huge-slowdown-dark-1_s_p.wav lokey=49 hikey=49 end=423379 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_huge-slowdown-dark-2_s_p.wav lokey=50 hikey=50 end=432510 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_ice-metal_s_p.wav lokey=51 hikey=51 end=284825 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_ice-vox-1_s_p.wav lokey=52 hikey=52 end=549888 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_ice-vox-2_s_p.wav lokey=53 hikey=53 end=562215 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_long-shimmer_s_p.wav lokey=54 hikey=54 end=393205 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_metal-ripple_s_p.wav lokey=55 hikey=55 end=99072 pitch_keycenter=55 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_metal-slowdown-1_s_p.wav lokey=56 hikey=56 end=407460 pitch_keycenter=56 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_metal-slowdown-2_s_p.wav lokey=57 hikey=57 end=429084 pitch_keycenter=57 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_metal-slowdown-3_s_p.wav lokey=58 hikey=58 end=425075 pitch_keycenter=58 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_rising-modulations_s_p.wav lokey=59 hikey=59 end=217856 pitch_keycenter=59 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_rotating-metal_s_p.wav lokey=60 hikey=60 end=221184 pitch_keycenter=60 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_sitck-roll_s_p.wav lokey=61 hikey=61 end=134144 pitch_keycenter=61 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_spooky-dissonance_s_p.wav lokey=62 hikey=62 end=265728 pitch_keycenter=62 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_jp8_spooky-harmonic_s_p.wav lokey=63 hikey=63 end=485376 pitch_keycenter=63 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_mini_pure-metallic_m_p.wav lokey=64 hikey=64 end=69888 pitch_keycenter=64 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_ms20_dissnonant-chime_s_p.wav lokey=65 hikey=65 end=193204 pitch_keycenter=65 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_ms20_long-phased_s_p.wav lokey=66 hikey=66 end=459262 pitch_keycenter=66 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_ob8_ceramic-chime_s_p.wav lokey=67 hikey=67 end=207386 pitch_keycenter=67 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_ob8_metal-ceramic-bowls-1_s_p.wav lokey=68 hikey=68 end=250496 pitch_keycenter=68 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_ob8_metal-ceramic-bowls-2_s_p.wav lokey=69 hikey=69 end=290341 pitch_keycenter=69 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_ob8_splash-sweep-1_s_p.wav lokey=70 hikey=70 end=186623 pitch_keycenter=70 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_ob8_splash-sweep-2_s_p.wav lokey=71 hikey=71 end=218112 pitch_keycenter=71 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_odys_airy-dissonance_s_p.wav lokey=72 hikey=72 end=58008 pitch_keycenter=72 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_odys_empty-metallic_s_p.wav lokey=73 hikey=73 end=106112 pitch_keycenter=73 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_ambient-1_s_p.wav lokey=74 hikey=74 end=134656 pitch_keycenter=74 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_ambient-2_s_p.wav lokey=75 hikey=75 end=151936 pitch_keycenter=75 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_ambient-3_s_p.wav lokey=76 hikey=76 end=149632 pitch_keycenter=76 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_corona-1_s_p.wav lokey=77 hikey=77 end=192512 pitch_keycenter=77 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_corona-2_s_p.wav lokey=78 hikey=78 end=188160 pitch_keycenter=78 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_corona-3_s_p.wav lokey=79 hikey=79 end=191744 pitch_keycenter=79 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_corona-4_s_p.wav lokey=80 hikey=80 end=188623 pitch_keycenter=80 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_corona-ice_s_p.wav lokey=81 hikey=81 end=351743 pitch_keycenter=81 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_cymbal-wash_s_p.wav lokey=82 hikey=82 end=139197 pitch_keycenter=82 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_delirious-vox_s_p.wav lokey=83 hikey=83 end=169472 pitch_keycenter=83 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_exotic-chime_s_p.wav lokey=84 hikey=84 end=151552 pitch_keycenter=84 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_harmony-mids_s_p.wav lokey=85 hikey=85 end=99860 pitch_keycenter=85 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_plastic-chime_m_p.wav lokey=86 hikey=86 end=109824 pitch_keycenter=86 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_surreal-cymbal_s_p.wav lokey=87 hikey=87 end=108011 pitch_keycenter=87 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_pro5_weird-metal_s_p.wav lokey=88 hikey=88 end=198656 pitch_keycenter=88 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_sys100_narrow-chime_s_p.wav lokey=89 hikey=89 end=132736 pitch_keycenter=89 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\cymbals\effect cymbals\wasd_fx-cym_sys100_spin-glass_s_p.wav lokey=90 hikey=90 end=88896 pitch_keycenter=90 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+

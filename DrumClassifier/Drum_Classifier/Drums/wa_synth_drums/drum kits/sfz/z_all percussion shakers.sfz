@@ -1,0 +1,90 @@
+/////////////////////////////////////////////////////////////////////////////
+// sfz definition file
+// copyright Chicken Systems, Inc.
+// -------------------------------------------------------------------------
+// Application: Translator 6 6.0, Build 14
+// Vendor: 
+
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_106_heavy-noise_m_p.wav lokey=36 hikey=36 end=25496 pitch_keycenter=36 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_106_noise-wash_m_p.wav lokey=37 hikey=37 end=48880 pitch_keycenter=37 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_jp8_ceramic_s_p.wav lokey=38 hikey=38 end=8808 pitch_keycenter=38 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_jp8_noise-metal_s_p.wav lokey=39 hikey=39 end=11528 pitch_keycenter=39 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_jp8_noise-metal-b_s_p.wav lokey=40 hikey=40 end=12224 pitch_keycenter=40 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_jp8_spin-metal_s_p.wav lokey=41 hikey=41 end=17888 pitch_keycenter=41 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_ms20_high-left_s_p.wav lokey=42 hikey=42 end=6536 pitch_keycenter=42 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_ms20_noise-hi-mids_s_p.wav lokey=43 hikey=43 end=3032 pitch_keycenter=43 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_ms20_swish-snare_s_p.wav lokey=44 hikey=44 end=7816 pitch_keycenter=44 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_ms20_techno-discord_m_p.wav lokey=45 hikey=45 end=7232 pitch_keycenter=45 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_crackle-pot-1_s_p.wav lokey=46 hikey=46 end=21168 pitch_keycenter=46 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_crackle-pot-2_s_p.wav lokey=47 hikey=47 end=21888 pitch_keycenter=47 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_crackle-pot-3_s_p.wav lokey=48 hikey=48 end=22624 pitch_keycenter=48 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_crackle-pot-4_s_p.wav lokey=49 hikey=49 end=34208 pitch_keycenter=49 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_crackle-pot-5_s_p.wav lokey=50 hikey=50 end=22144 pitch_keycenter=50 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_crackle-pot-6_s_p.wav lokey=51 hikey=51 end=48320 pitch_keycenter=51 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_crackle-pot-7_s_p.wav lokey=52 hikey=52 end=31324 pitch_keycenter=52 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_fierce_s_p.wav lokey=53 hikey=53 end=8604 pitch_keycenter=53 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_flutters_s_p.wav lokey=54 hikey=54 end=29783 pitch_keycenter=54 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_grit-sweep_s_p.wav lokey=55 hikey=55 end=8174 pitch_keycenter=55 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_juju-shake-1_s_p.wav lokey=56 hikey=56 end=26400 pitch_keycenter=56 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_juju-shake-2_s_p.wav lokey=57 hikey=57 end=46943 pitch_keycenter=57 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_kung-fu_s_p.wav lokey=58 hikey=58 end=11281 pitch_keycenter=58 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_noise-swish_s_p.wav lokey=59 hikey=59 end=26400 pitch_keycenter=59 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_rustic-harsh-1_s_p.wav lokey=60 hikey=60 end=12961 pitch_keycenter=60 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_rustic-harsh-2_s_p.wav lokey=61 hikey=61 end=15729 pitch_keycenter=61 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_sharp-rise_s_p.wav lokey=62 hikey=62 end=5812 pitch_keycenter=62 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_shimmy-sweep-1_s_p.wav lokey=63 hikey=63 end=10976 pitch_keycenter=63 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_shimmy-sweep-2_s_p.wav lokey=64 hikey=64 end=9328 pitch_keycenter=64 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_shimmy-sweep-3_s_p.wav lokey=65 hikey=65 end=9680 pitch_keycenter=65 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_shimmy-sweep-4_s_p.wav lokey=66 hikey=66 end=9456 pitch_keycenter=66 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_shimmy-sweep-5_s_p.wav lokey=67 hikey=67 end=8821 pitch_keycenter=67 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_skid-blip_m_p.wav lokey=68 hikey=68 end=5156 pitch_keycenter=68 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_swoosh-grain_s_p.wav lokey=69 hikey=69 end=18480 pitch_keycenter=69 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_tough-short-1_s_p.wav lokey=70 hikey=70 end=9616 pitch_keycenter=70 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_tough-short-2_s_p.wav lokey=71 hikey=71 end=9520 pitch_keycenter=71 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_odys_whirlwind_s_p.wav lokey=72 hikey=72 end=26560 pitch_keycenter=72 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_sh09_soft-noise_s_p.wav lokey=73 hikey=73 end=26576 pitch_keycenter=73 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_sh09_soft-noise-b_s_p.wav lokey=74 hikey=74 end=19488 pitch_keycenter=74 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_sys100_harsh-ice_s_p.wav lokey=75 hikey=75 end=10424 pitch_keycenter=75 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
+<region> sample=..\..\processed drums\percussion\shakers\wasd_shaker_sys100_hollow-crunch_s_p.wav lokey=76 hikey=76 end=29472 pitch_keycenter=76 bend_up=700 bend_down=-700 amp_veltrack=59.842518 ampeg_decay=0.05 ampeg_release=200.199997 pitchlfo_freq=5.998879 
+
