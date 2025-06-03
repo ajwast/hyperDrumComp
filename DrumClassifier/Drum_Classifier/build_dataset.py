@@ -52,3 +52,50 @@ class DrumDatasetBuilder:
         df.to_csv(output_path, index=False)
         print(f"✅ Saved dataset to {output_path}")
 
+
+class SyntheticMixer:
+    def __init__(self, file_dict, sample_rate=22050, max_mix=3, extractor=None):
+        """
+        file_dict: dict with keys = labels (e.g. 'kick') and values = list of paths to audio files.
+        extractor: instance of DrumFeatureExtractor or similar.
+        """
+        self.file_dict = file_dict
+        self.sample_rate = sample_rate
+        self.max_mix = max_mix
+        self.extractor = extractor or DrumFeatureExtractor(sample_rate=sample_rate)
+        self.labels = list(file_dict.keys())
+        self.mlb = MultiLabelBinarizer(classes=self.labels)
+
+    def mix_samples(self):
+        selected_labels = random.sample(self.labels, k=random.randint(2, self.max_mix))
+        signals = []
+
+        for label in selected_labels:
+            path = random.choice(self.file_dict[label])
+            y, _ = librosa.load(path, sr=self.sample_rate)
+            signals.append(y)
+
+        # Pad signals to the same length
+        max_len = max(len(s) for s in signals)
+        padded = [np.pad(s, (0, max_len - len(s))) for s in signals]
+
+        # Mix and normalize
+        mix = np.sum(padded, axis=0)
+        mix /= np.max(np.abs(mix)) + 1e-9  # normalize to avoid clipping
+
+        return mix, selected_labels
+
+    def generate_dataset(self, n_samples=500):
+        feature_list = []
+        label_list = []
+
+        for _ in range(n_samples):
+            mix, labels = self.mix_samples()
+            features = self.extractor.extract_features(mix)
+            feature_list.append(features)
+            label_list.append(labels)
+
+        X = pd.DataFrame(feature_list)
+        Y = pd.DataFrame(self.mlb.fit_transform(label_list), columns=self.mlb.classes_)
+        dataset = pd.concat([X, Y], axis=1)
+        return dataset
