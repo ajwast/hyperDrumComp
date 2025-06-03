@@ -1,5 +1,0 @@
-When Loading Halion Patches you may need to locate the samples.
- 
-This is simply done by double clicking the fxp file (Halion Patch)
-within the Halion Browser window, and when prompted click on the automatic  or manual search button, then locate the Root folder of  the pack or CD you have purchased Halion will then find the samples for the patch.
-It is advisable to then resave the patch so you will not have to repeat this procedure.

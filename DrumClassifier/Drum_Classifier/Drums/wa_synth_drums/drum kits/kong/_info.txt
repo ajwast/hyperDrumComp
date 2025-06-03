@@ -1,1 +1,0 @@
-All patches created with kong in Reason version 6.5.3
