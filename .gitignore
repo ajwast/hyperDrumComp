@@ -1,0 +1,27 @@
+# Python & environments
+.venv/
+venv/
+py_env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+
+# Data, features & model artifacts
+data/
+Drums/
+*.csv
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.onnx
+runs/
+checkpoints/
