@@ -1,16 +1,25 @@
 # hyperDrumComp
 
+This is a long format project aiming to combine several aspects of Music and Machine Learning into a unified system. It expands on concepts from the Deep Steps project in rhythm generation but applies it to entire drum parts and allow for user-training of the generative model via audio loops.
+
+Stage 1: Drum classifier NN for use in user training pipeline
+Stage 2: Audio loop data pipeline. User can supply audio loops of drum breaks, the classifier identifies what drums sounds are present at each 16th time step and builds rhythm and groove encodings from these as in Deep Steps for each drum part (kick, snare, hi hat).
+Stage 3: Re-create the L2-RAE NN and Gausian regression models for user-training and generation of drum grooves.
+
+## Stage 1: Drum Classifier
+
 Multi-label PyTorch neural network pipeline for identifying drum sounds in audio slices, including simultaneous overlapping hits (for example, kick + hi-hat).
 
-## Setup
+See [DrumClassifier/ARCHITECTURE.md](DrumClassifier/ARCHITECTURE.md) for a detailed breakdown of the CNN architecture, spectrogram representation, training objective, and design justifications.
+
+## Setup (Shared Root Environment)
 
 ```bash
 uv venv .venv --python 3.12
-uv pip install --python .venv/bin/python -e ".[dev]"
+# On CPU-only Linux machines, install PyTorch CPU wheels first if preferred:
+uv pip install --python .venv/bin/python --index-url https://download.pytorch.org/whl/cpu torch
+uv pip install --python .venv/bin/python -e "./DrumClassifier[dev]"
 ```
-
-(On CPU-only Linux machines, install PyTorch CPU wheels first if preferred:
-`uv pip install --python .venv/bin/python --index-url https://download.pytorch.org/whl/cpu torch`.)
 
 ## Pipeline Overview
 
@@ -27,22 +36,24 @@ uv pip install --python .venv/bin/python -e ".[dev]"
 
 ## CLI Usage
 
+Run from the repository root using the shared `.venv`:
+
 ```bash
 # 1. (Optional) Build and inspect a one-shot sample manifest
-.venv/bin/drum-build-manifest --data-dir /path/to/drum_oneshots --output data/manifest.csv
+.venv/bin/drum-build-manifest --data-dir /path/to/drum_oneshots --output DrumClassifier/data/manifest.csv
 
-# 2. Train from a one-shot folder (auto-splits into data/splits/*.csv)
-.venv/bin/drum-train --data-dir /path/to/drum_oneshots --checkpoint checkpoints/drum_cnn.pt
+# 2. Train from a one-shot folder (auto-splits into DrumClassifier/data/splits/*.csv)
+.venv/bin/drum-train --data-dir /path/to/drum_oneshots --splits-dir DrumClassifier/data/splits --checkpoint DrumClassifier/checkpoints/drum_cnn.pt
 
 # 3. Evaluate on the held-out test split
-.venv/bin/drum-eval --checkpoint checkpoints/drum_cnn.pt --manifest data/splits/test_manifest.csv
+.venv/bin/drum-eval --checkpoint DrumClassifier/checkpoints/drum_cnn.pt --manifest DrumClassifier/data/splits/test_manifest.csv
 
 # 4. Run inference on an audio slice (or longer audio with --mode fixed|onset)
-.venv/bin/drum-infer --checkpoint checkpoints/drum_cnn.pt --input /path/to/slice.wav
+.venv/bin/drum-infer --checkpoint DrumClassifier/checkpoints/drum_cnn.pt --input /path/to/slice.wav
 ```
 
 ## Tests
 
 ```bash
-.venv/bin/pytest
+.venv/bin/pytest DrumClassifier/tests
 ```

@@ -6,7 +6,6 @@ build-backend = "setuptools.build_meta"
 name = "drum-classifier"
 version = "0.2.0"
 description = "Multi-label PyTorch neural network for drum sound classification in audio slices"
-readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "torch>=2.2.0",

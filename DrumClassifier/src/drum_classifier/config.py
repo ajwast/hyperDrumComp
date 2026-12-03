@@ -14,6 +14,7 @@ DEFAULT_LABEL_KEYWORDS: dict[str, str] = {
     "bassdrum": "kick",
     "kick": "kick",
     "snare": "snare",
+    "snr": "snare",
     "clap": "clap",
     "hi-hat": "hi-hat",
     "hihat": "hi-hat",
